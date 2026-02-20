@@ -8,3 +8,11 @@ def print_spam():
 
 
 do_twice(print_spam)
+
+def right_justify(s):
+    spaces = 60 - len(s)
+    if spaces > 0:
+        print(' ' * spaces + s)
+    else:
+        print(s)
+       
